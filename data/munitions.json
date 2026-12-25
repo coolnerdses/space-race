@@ -1,0 +1,30 @@
+[
+{"name": "Slug", "description": "Steel railgun slug.", "cd_area": 0.003, "munition": true, "start_T": 800,
+ "parts": [{"name": "Slug", "kind": "slug", "mass": 1.0, "pos": [0, 0, 0], "size": [0.18, 0.03, 0.03], "shape": "cylinder"}]},
+{"name": "Flak shell", "description": "Proximity-fused gun shell.", "cd_area": 0.003, "munition": true, "start_T": 420, "fragments": [60, 0.006, 25.0],
+ "parts": [{"name": "Shell", "kind": "slug", "mass": 0.5, "pos": [0, 0, 0], "size": [0.15, 0.035, 0.035], "shape": "cylinder"}]},
+{"name": "Fragments", "description": "Debris from a hit.", "cd_area": 0.002, "munition": true, "start_T": 500,
+ "parts": [{"name": "Fragment", "kind": "slug", "mass": 0.05, "pos": [0, 0, 0], "size": [0.05, 0.05, 0.01]}]},
+{"name": "Decoy", "description": "Inflatable hot body that outshines a ship in the infrared for a minute or two.", "cd_area": 3, "munition": true, "start_T": 800,
+ "parts": [{"name": "Hot balloon", "kind": "radiator", "mass": 20, "pos": [0, 0, 0], "size": [1.4, 1.4, 1.4], "area": 6}]},
+{"name": "Lance", "description": "Ship-killing missile. Kills by impact.", "cd_area": 0.3, "munition": true,
+ "parts": [
+  {"name": "Penetrator", "kind": "structure", "mass": 21, "pos": [0.8, 0, 0], "size": [0.6, 0.2, 0.2], "shape": "cylinder"},
+  {"name": "Propellant tank", "kind": "tank", "mass": 14, "pos": [-0.1, 0, 0], "size": [1.1, 0.4, 0.4], "shape": "cylinder", "propellant": "MMH/NTO", "capacity": 130},
+  {"name": "Rocket motor", "kind": "engine", "mass": 12, "pos": [-0.95, 0, 0], "size": [0.6, 0.35, 0.35], "shape": "cylinder", "engine": "chemical", "propellant": "MMH/NTO", "thrust": 15000, "isp": 310},
+  {"name": "Infrared seeker", "kind": "infrared", "mass": 10, "pos": [1.2, 0, 0], "size": [0.2, 0.2, 0.2], "load": 40, "aperture": 0.12},
+  {"name": "Guidance computer", "kind": "computer", "mass": 3, "pos": [1.05, 0, 0], "size": [0.12, 0.12, 0.12], "load": 40},
+  {"name": "Data link", "kind": "radio", "mass": 2, "pos": [0.45, 0, 0], "size": [0.1, 0.1, 0.1], "load": 20, "aperture": 0.1, "tx_power": 10},
+  {"name": "Battery", "kind": "battery", "mass": 8, "pos": [0.45, 0, 0], "size": [0.15, 0.15, 0.15], "energy": 5000000},
+  {"name": "Radiator", "kind": "radiator", "mass": 1, "pos": [0.45, 0, 0], "size": [0.4, 0.4, 0.4], "area": 0.35}]},
+{"name": "Dart", "description": "Small interceptor. Bursts into fragments as it passes its target.", "cd_area": 0.05, "munition": true, "fragments": [200, 0.005, 30.0],
+ "parts": [
+  {"name": "Fragment sleeve", "kind": "structure", "mass": 3, "pos": [0.3, 0, 0], "size": [0.2, 0.12, 0.12], "shape": "cylinder"},
+  {"name": "Propellant tank", "kind": "tank", "mass": 1.5, "pos": [0, 0, 0], "size": [0.5, 0.18, 0.18], "shape": "cylinder", "propellant": "MMH/NTO", "capacity": 13},
+  {"name": "Rocket motor", "kind": "engine", "mass": 2.2, "pos": [-0.4, 0, 0], "size": [0.25, 0.15, 0.15], "shape": "cylinder", "engine": "chemical", "propellant": "MMH/NTO", "thrust": 5000, "isp": 280},
+  {"name": "Infrared seeker", "kind": "infrared", "mass": 2.5, "pos": [0.5, 0, 0], "size": [0.1, 0.1, 0.1], "load": 15, "aperture": 0.07},
+  {"name": "Guidance computer", "kind": "computer", "mass": 1, "pos": [0.42, 0, 0], "size": [0.08, 0.08, 0.08], "load": 15},
+  {"name": "Data link", "kind": "radio", "mass": 0.5, "pos": [0.42, 0, 0], "size": [0.05, 0.05, 0.05], "load": 10, "aperture": 0.05, "tx_power": 5},
+  {"name": "Battery", "kind": "battery", "mass": 1, "pos": [0.42, 0, 0], "size": [0.08, 0.08, 0.08], "energy": 500000},
+  {"name": "Radiator", "kind": "radiator", "mass": 0.3, "pos": [0.42, 0, 0], "size": [0.2, 0.2, 0.2], "area": 0.12}]}
+]

@@ -1,0 +1,6 @@
+numpy>=1.26,<3
+numba>=0.60
+moderngl>=5.10
+glfw>=2.7
+imgui-bundle>=1.6
+PyOpenGL>=3.1.7
